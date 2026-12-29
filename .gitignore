@@ -1,0 +1,35 @@
+# AI / IDE / araç klasörleri
+.agents/
+.vscode/
+.idea/
+
+# Python önbellek ve sanal ortamlar
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Paketleme ve derleme çıktıları
+build/
+dist/
+*.spec
+
+# Kişisel uygulama verisi, geçici ve yedek dosyalar
+butce_verileri.json
+butce_verileri.json.tmp
+butce_verileri.corrupt.bak
+*.bak
+*.tmp
+*.log
+
+# Ortam değişkenleri
+.env
+.env.*
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini

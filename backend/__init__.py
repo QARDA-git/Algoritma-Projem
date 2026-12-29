@@ -1,0 +1,1 @@
+"""BütçeTakip backend package."""
